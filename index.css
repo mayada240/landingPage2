@@ -1,0 +1,1241 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+header {
+  width: 100%;
+  height: 10vh;
+  display: flex;
+  align-items: center;
+  #menuIcon {
+    font-size: 30px;
+    padding-left: 100px;
+    color: #111111;
+  }
+}
+section {
+  width: 100%;
+  .parent {
+    width: 100%;
+    height: 120vh;
+
+    background-image: url("./pexels-photo-1270076.jpg");
+    z-index: 0;
+    background-size: cover;
+    background-position: 50% top;
+    background-repeat: no-repeat;
+
+    display: flex;
+    .left {
+      width: 45%;
+      height: 70%;
+      border: 20px solid #fda802;
+      margin-top: 3rem;
+      margin-left: 8rem;
+
+      position: relative;
+      .top {
+        width: 100%;
+        height: 30vh;
+        font-family: "Montserrat", sans-serif;
+        font-size: 35px;
+        font-weight: 700;
+        left: 3rem;
+        top: 10rem;
+        position: absolute;
+        background-color: white;
+        color: #111111;
+        display: flex;
+        align-items: center;
+      }
+    }
+    .right {
+      width: 100%;
+
+      height: 100%;
+
+      /* background-color: yellowgreen; */
+      /* img {
+        width: 100%;
+        height: 800px;
+        object-fit: cover;
+      } */
+    }
+  }
+}
+main {
+  width: 100%;
+  height: 80vh;
+  .mainsection {
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    .leftside {
+      margin-left: 8rem;
+      margin-top: 12.5rem;
+      width: 50%;
+      button {
+        width: 120px;
+        height: 40px;
+        border-radius: 30px;
+        color: white;
+        text-transform: uppercase;
+        font-family: "Open Sans", sans-serif;
+        background-color: #1948ff;
+        border: 0;
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 2.5rem;
+        &:hover {
+          background-color: #1947ff85;
+        }
+      }
+      p {
+        line-height: 1.6;
+        font-size: 18px;
+        font-weight: 400;
+        color: #111111;
+        font-family: "Open Sans", sans-serif;
+      }
+    }
+    .rightside {
+      width: 30%;
+      height: 100%;
+      border: 20px solid #1948ff;
+      background-color: white;
+      position: relative;
+      /* margin-right: 20px; */
+      /* margin-top: 20px; */
+      .inside {
+        width: 100%;
+        height: 20vh;
+        font-family: "Montserrat", sans-serif;
+        font-size: 38px;
+        font-weight: 700;
+        right: 3rem;
+        top: 10rem;
+        position: absolute;
+        background-color: white;
+        color: #111111;
+        display: flex;
+        align-items: center;
+      }
+    }
+  }
+}
+.contact {
+  margin-top: 16.5rems;
+  width: 100%;
+  height: 40vh;
+  background-color: #fda802;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .inside {
+    width: 80%;
+    height: 60%;
+    display: flex;
+    background-color: white;
+    .leftcontact {
+      width: 70%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      i.fa-mobile-screen {
+        font-size: 50px;
+        width: 90px;
+        height: 90px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #1948ff;
+        color: white;
+      }
+      h2 {
+        margin-left: 1.5rem;
+        font-family: "Montserrat", sans-serif;
+        font-size: 45px;
+        font-weight: 700;
+        color: #111111;
+      }
+      p {
+        margin-left: 6.25rem;
+        font-family: "Montserrat", sans-serif;
+        font-size: 20px;
+        font-weight: 400;
+        color: #111111;
+        a {
+          text-decoration: none;
+          text-transform: uppercase;
+          font-weight: 700;
+          color: #1948ff;
+        }
+      }
+    }
+
+    .rightcontact {
+      width: 30%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      button {
+        width: 200px;
+        height: 50px;
+        border-radius: 30px;
+        color: white;
+        text-transform: uppercase;
+        font-family: "Open Sans", sans-serif;
+        background-color: #1948ff;
+        border: 0;
+        font-size: 12px;
+        font-weight: 600;
+        margin-bottom: 2.5rem;
+        &:hover {
+          background-color: #fda802;
+          color: #1948ff;
+        }
+      }
+    }
+  }
+}
+.itsolution {
+  width: 100%;
+  height: 20vh;
+  p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    color: #111111;
+    margin-left: 6.5rem;
+    margin-top: 3rem;
+  }
+  button {
+    width: 160px;
+    height: 50px;
+    margin-left: 6rem;
+    margin-top: 3rem;
+    border-radius: 30px;
+    color: white;
+    text-transform: uppercase;
+    font-family: "Open Sans", sans-serif;
+    background-color: #1948ff;
+    border: 0;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    &:hover {
+      background-color: #fda802;
+      color: #1948ff;
+    }
+  }
+}
+.articals {
+  margin-top: 10%;
+  width: 100%;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+  .parent2 {
+    width: 80%;
+    /* height:100%; */
+    display: flex;
+    margin-bottom: 8%;
+    /* 
+  background-color: #1948ff; */
+    .sonLeft {
+      width: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      .number1 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        color: white;
+        width: 80px;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 5%;
+        /* margin-left: 100px;
+    margin-top: 50px; */
+        border-radius: 80px;
+        background-color: #111111;
+      }
+      p {
+        font-size: 16px;
+        font-family: "Open Sans", sans-serif;
+        line-height: 1.7;
+      }
+    }
+    .sonRight {
+      width: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      .number2 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        color: white;
+        width: 80px;
+        height: 80px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 5%;
+        border-radius: 80px;
+        background-color: #1948ff;
+      }
+      p {
+        font-size: 16px;
+        font-family: "Open Sans", sans-serif;
+        line-height: 1.7;
+      }
+    }
+  }
+}
+
+.business {
+  width: 100%;
+  height: 80vh;
+ 
+  margin-top: 7%;
+  display: flex;
+
+  justify-content: center;
+
+  .bussinessdata {
+    width: 80%;
+    height: 50%;
+  
+    display: flex;
+   
+    flex-direction: column;
+    .rowOne {
+      width: 100%;
+      height: 100%;
+    
+      display: flex;
+
+      .rowText {
+        width: 25%;
+        h3 {
+          font-family: "Montserrat", sans-serif;
+          font-size: 24px;
+          font-weight: 700;
+          color: #111111;
+          margin-left: 2.5rem;
+          margin-top: 2.5rem;
+        }
+        p {
+          font-family: "Open Sans", sans-serif;
+          margin-left: 40px;
+          margin-top: 20px;
+          font-size: 15px;
+          font-weight: 600;
+          a {
+            text-decoration: none;
+            color: #1948ff;
+            font-family: "Montserrat", sans-serif;
+            text-transform: capitalize;
+          }
+        }
+      }
+      img {
+        width: 265px;
+        height: 258px;
+        object-fit: cover;
+        
+      }
+    }
+    .rowTwo {
+      display: flex;
+      p {
+        font-family: "Open Sans", sans-serif;
+        margin-left: 20px;
+        margin-top: 160px;
+        font-size: 15px;
+        font-weight: 600;
+        color: #111111;
+      }
+      img {
+        width: 265px;
+        height: 258px;
+        object-fit: cover;
+      }
+    }
+  }
+}
+.aboutSection {
+  margin-top: 10%;
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* background-color: purple; */
+  .aboutParent {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    /* background-color: palevioletred; */
+    .leftAbout {
+      width: 50%;
+      height: 100%;
+      /* background-color: yellowgreen; */
+      .rectangle1 {
+        width: 70%;
+        height: 100%;
+        border: 20px solid #fda802;
+        background-color: white;
+        position: relative;
+        .insideLeft {
+          width: 450px;
+          height: 55vh;
+
+          left: 3rem;
+          top: 4rem;
+          background-color: white;
+          box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2),
+            0 6px 20px 0 rgba(0, 0, 0, 0.19);
+          position: absolute;
+
+          .circleImg {
+            width: 200px; /* حجم الدائرة */
+            height: 200px; /* لازم يكون نفس العرض علشان تبقى دائرة كاملة */
+            border-radius: 50%; /* يحول الصورة لدائرة */
+            overflow: hidden;
+            /* يخلي أي جزء زائد عن الدائرة مخفي */
+            display: inline-block;
+            margin: 40px 0px 10px 50px;
+
+            background-image: url("./successful-old-businessman-suit-glasses-looking-confident.jpg");
+            background-size: cover;
+            background-position: 50% top;
+            background-repeat: no-repeat;
+          }
+        }
+        p {
+          font-family: "Montserrat", sans-serif;
+          padding-left: 25px;
+          font-size: 22px;
+          font-weight: 700;
+          color: #111111;
+        }
+      }
+    }
+  }
+  .rightAbout {
+    width: 50%;
+    height: 100%;
+
+    .rightAbout {
+      margin-left: 60px;
+      margin-top: 100px;
+      width: 90%;
+      height: 100%;
+      button {
+        width: 130px;
+        height: 40px;
+        border-radius: 30px;
+        color: white;
+        text-transform: uppercase;
+        font-family: "Open Sans", sans-serif;
+        background-color: #1948ff;
+        border: 0;
+        font-size: 13px;
+        font-weight: 700;
+        margin-bottom: 40px;
+        &:hover {
+          background-color: #1947ff85;
+        }
+      }
+      p {
+        line-height: 1.6;
+        font-size: 16px;
+        font-weight: 400;
+        color: #111111;
+        font-family: "Open Sans", sans-serif;
+      }
+    }
+  }
+}
+
+.team {
+  margin-top: 5rem;
+  width: 100%;
+  height: 200vh;
+  background-color: #f2f2f2;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  .teamParent {
+    display: flex;
+    justify-content: center;
+    width: 85%;
+    height: 100%;
+    /* background-color: #1948ff; */
+    gap: 2rem;
+    .card {
+      width: 30%;
+      height: 86%;
+      border-radius: 2px;
+      background-color: white;
+      margin-top: 4rem;
+      display: flex;
+      flex-direction: column; /* مهم لو في أكتر من عنصر */
+      justify-content: center;
+      align-items: center;
+      .imgCircle1 {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+        /* margin: 40px 0 10px 50px; */
+
+        background-image: url("./portrait-young-woman-casual-clothes-with-blonde-dyed-hair-gently-smiling-during-pleasant-conversation-standing-closed-posture.jpg");
+        background-size: cover;
+        background-position: 90% top;
+        background-repeat: no-repeat;
+      }
+      .textTeam {
+        text-align: center;
+        h3 {
+          margin-top: 2rem;
+          font-family: "Montserrat", sans-serif;
+          font-size: 28px;
+          font-weight: 700;
+          color: #111111;
+        }
+        p {
+          font-size: 16px;
+          font-weight: 400;
+          color: #111111;
+          font-family: "Open Sans", sans-serif;
+          font-style: italic;
+        }
+        i.fa-instagram {
+          color: #fda802;
+          font-size: 60px;
+        }
+      }
+    }
+    .card2 {
+      width: 30%;
+      height: 86%;
+      border-radius: 2px;
+      background-color: white;
+      margin-top: 4rem;
+      display: flex;
+      flex-direction: column; /* مهم لو في أكتر من عنصر */
+      justify-content: center;
+      align-items: center;
+      .imgCircle2 {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+
+        /* margin: 40px 20px 10px 20px; */
+
+        background-image: url("./08a3461f-6e0c-4b94-8524-b2fc1f0ce15b.jpg");
+        background-size: cover;
+        background-position: 90% top;
+        background-repeat: no-repeat;
+      }
+    }
+    .textTeam {
+      text-align: center;
+      h3 {
+        margin-top: 2rem;
+        font-family: "Montserrat", sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        color: #111111;
+      }
+      p {
+        font-size: 16px;
+        font-weight: 400;
+        color: #111111;
+        font-family: "Open Sans", sans-serif;
+        font-style: italic;
+      }
+      i.fa-instagram {
+        color: #fda802;
+        font-size: 60px;
+      }
+    }
+
+    .card3 {
+      width: 30%;
+      height: 86%;
+      border-radius: 2px;
+      background-color: white;
+      margin-top: 4rem;
+      display: flex;
+      flex-direction: column; /* مهم لو في أكتر من عنصر */
+      justify-content: center;
+      align-items: center;
+      .imgCircle3 {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+
+        /* margin: 40px 20px 10px 20px; */
+
+        background-image: url("./e916e899-9128-4aac-8760-007d5815c973.jpg");
+        background-size: cover;
+        background-position: 20% top;
+        background-repeat: no-repeat;
+      }
+    }
+    .textTeam {
+      text-align: center;
+      h3 {
+        margin-top: 2rem;
+        font-family: "Montserrat", sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        color: #111111;
+      }
+      p {
+        font-size: 16px;
+        font-weight: 400;
+        color: #111111;
+        font-family: "Open Sans", sans-serif;
+        font-style: italic;
+      }
+      i.fa-instagram {
+        color: #fda802;
+        font-size: 60px;
+      }
+    }
+  }
+  .teamParent2 {
+    display: flex;
+    justify-content: center;
+    width: 85%;
+    height: 100%;
+    /* background-color: #1948ff; */
+    gap: 2rem;
+    .card4 {
+      width: 30%;
+      height: 86%;
+      border-radius: 2px;
+      background-color: white;
+      margin-top: 1rem;
+      display: flex;
+      flex-direction: column; /* مهم لو في أكتر من عنصر */
+      justify-content: center;
+      align-items: center;
+      .imgCircle4 {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+
+        /* margin: 40px 20px 10px 20px; */
+
+        background-image: url("./pexels-vladimir-konoplev-12088590-Copy.jpg");
+        background-size: cover;
+        background-position: 60% top;
+        background-repeat: no-repeat;
+      }
+      .textTeam {
+        text-align: center;
+        h3 {
+          margin-top: 2rem;
+          font-family: "Montserrat", sans-serif;
+          font-size: 28px;
+          font-weight: 700;
+          color: #111111;
+        }
+        p {
+          font-size: 16px;
+          font-weight: 400;
+          color: #111111;
+          font-family: "Open Sans", sans-serif;
+          font-style: italic;
+        }
+        i.fa-instagram {
+          color: #fda802;
+          font-size: 60px;
+        }
+      }
+    }
+
+    .card5 {
+      width: 30%;
+      height: 86%;
+      border-radius: 2px;
+      background-color: white;
+      margin-top: 1rem;
+      display: flex;
+      flex-direction: column; /* مهم لو في أكتر من عنصر */
+      justify-content: center;
+      align-items: center;
+      .imgCircle5 {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+
+        /* margin: 40px 20px 10px 20px; */
+
+        background-image: url("./pexels-pixabay-157661.jpg");
+        background-size: cover;
+        background-position: 60% top;
+        background-repeat: no-repeat;
+      }
+      .textTeam {
+        text-align: center;
+        h3 {
+          margin-top: 2rem;
+          font-family: "Montserrat", sans-serif;
+          font-size: 28px;
+          font-weight: 700;
+          color: #111111;
+        }
+        p {
+          font-size: 16px;
+          font-weight: 400;
+          color: #111111;
+          font-family: "Open Sans", sans-serif;
+          font-style: italic;
+        }
+        i.fa-instagram {
+          color: #fda802;
+          font-size: 60px;
+        }
+      }
+    }
+    .card6 {
+      width: 30%;
+      height: 86%;
+      background-color: white;
+      margin-top: 1rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      .textTeam {
+        p {
+          font-size: 16px;
+          font-weight: 400;
+          color: #111111;
+          font-family: "Open Sans", sans-serif;
+        }
+        i.fa-arrow-right-long {
+          color: #111111;
+          font-size: 60px;
+        }
+      }
+    }
+  }
+}
+
+.counter {
+  width: 100%;
+  height: 45vh;
+  background-color: #1948ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .innerCounter {
+    width: 80%;
+    height: 70%;
+    /* background-color: aliceblue; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    .iconText {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      i.fa-user {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background-color: #fda802;
+
+        color: white;
+        font-size: 40px;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      i.fa-users {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background-color: #fda802;
+
+        color: white;
+        font-size: 40px;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      i.fa-briefcase {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background-color: #fda802;
+
+        color: white;
+        font-size: 40px;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      i.fa-trophy {
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        background-color: #fda802;
+
+        color: white;
+        font-size: 40px;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      p {
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+        font-size: 28px;
+        font-weight: 800;
+        line-height: 1.6;
+        color: white;
+      }
+    }
+  }
+}
+
+.twoCharacter {
+
+  width: 100%;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .charParent {
+    width: 80%;
+    height: 100%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+  }
+
+  .charLeft {
+    width: 38%;
+    height: 60%;
+    margin-top: 25%;
+    border: 20px solid #fda802;
+    background-color: white;
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    .picCircle {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      /* margin: 40px 0 10px 50px; */
+      left: 90px;
+      top: -100px;
+      position: absolute;
+      background-image: url("./pexels-samad-ismayilov-804009.jpg");
+      background-size: cover;
+      background-position: 90% top;
+      background-repeat: no-repeat;
+    }
+
+    .textTop {
+      margin-top: 120px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+      p {
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+        font-size: 28px;
+        font-weight: 800;
+        line-height: 1.6;
+        color: #111111;
+      }
+      .socialIcons {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        i.fa-facebook-f {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-top: 10%;
+          width: 80px;
+          height: 80px;
+          font-size: 40px;
+          color: #111111;
+        }
+
+        i.fa-twitter {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-top: 10%;
+          width: 80px;
+          height: 80px;
+          font-size: 40px;
+          color: #111111;
+        }
+
+        i.fa-instagram {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          margin-top: 10%;
+          width: 80px;
+          height: 80px;
+          font-size: 40px;
+          color: #111111;
+        }
+      }
+    }
+
+    .textDown {
+      margin-top: 82px;
+      p {
+        text-align: center;
+        font-family: "Montserrat", sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        line-height: 1.6;
+        color: #111111;
+      }
+    }
+  }
+}
+.charRight {
+  width: 38%;
+  height: 60%;
+  background-color: violet;
+  margin-top: 10%;
+  border: 20px solid #1948ff;
+  background-color: white;
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  .picCircle {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    /* margin: 40px 0 10px 50px; */
+    left: 90px;
+    top: -100px;
+    position: absolute;
+    background-image: url("./pexels-christina-morillo-1181742.jpg");
+    background-size: cover;
+    background-position: 90% top;
+    background-repeat: no-repeat;
+  }
+
+  .textTop {
+    margin-top: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+
+    p {
+      text-align: center;
+      font-family: "Montserrat", sans-serif;
+      font-size: 28px;
+      font-weight: 800;
+      line-height: 1.6;
+      color: #111111;
+    }
+    .socialIcons {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      i.fa-facebook-f {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 10%;
+        width: 80px;
+        height: 80px;
+        font-size: 40px;
+        color: #fda802;
+      }
+
+      i.fa-twitter {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 10%;
+        width: 80px;
+        height: 80px;
+        font-size: 40px;
+        color: #fda802;
+      }
+
+      i.fa-instagram {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 10%;
+        width: 80px;
+        height: 80px;
+        font-size: 40px;
+        color: #fda802;
+      }
+    }
+  }
+
+  .textDown {
+    margin-top: 82px;
+    p {
+      text-align: center;
+      font-family: "Montserrat", sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.6;
+      color: #111111;
+    }
+  }
+}
+
+.clientLogo {
+  margin-top: 220px;
+  width: 100%;
+  height: 60vh;
+  background-color: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  .logoCenter {
+    width: 90%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+
+    p {
+      font-family: "Montserrat", sans-serif;
+      font-size: 40px;
+      font-weight: 700;
+      color: #111111;
+      margin-left: 100px;
+    }
+    .logos {
+      display: flex;
+      /* align-items: center; */
+      justify-content: center;
+      gap: 60px;
+      margin-top: 30px;
+
+      img {
+        width: 100px;
+        height: 100px;
+      }
+    }
+  }
+}
+
+footer {
+  width: 100%;
+  height: 90vh;
+  background-color: #fda802;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  .footerInner {
+    width: 90%;
+    height: 100%;
+  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    .leftside {
+      width: 40%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      h3 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 35px;
+        font-weight: 700;
+        color: white;
+        margin-left: 25px;
+        margin-bottom: 20px;
+      }
+
+.picContact{
+
+
+
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+ background-image: url("./pexels-fauxels-3184608.jpg");
+ background-size: cover;
+ background-repeat: no-repeat;
+ 
+ background-position: center 80%;
+}
+
+
+
+
+
+
+
+
+
+      p {
+        font-family: "Montserrat", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        color: white;
+        margin-left: 25px;
+        margin-top: 20px;
+      }
+      .location {
+        margin-top: 50px;
+        display: flex;
+        /* align-items: center; */
+        /* justify-content: center; */
+        i.fa-location-dot {
+          color: #1948ff;
+
+          font-size: 30px;
+        }
+        h3 {
+          font-family: "Montserrat", sans-serif;
+          font-size: 25px;
+          font-weight: 700;
+          color: white;
+          margin-left: 5px;
+          margin-bottom: 20px;
+        }
+      }
+    }
+
+    .rightside {
+      width: 60%;
+      height: 100%;
+
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+     
+
+      h3 {
+        font-family: "Montserrat", sans-serif;
+        font-size: 35px;
+        font-weight: 700;
+        color: white;
+        margin-left: 25px;
+        margin-bottom: 20px;
+      }
+      p {
+        font-family: "Montserrat", sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+        color: white;
+        margin-left: 25px;
+        margin-top: 20px;
+      }
+      .inputform {
+        margin-left: 25px;
+        margin-top: 20px;
+        .emailaddress {
+        width: 300px;
+        height: 40px;
+        margin-bottom: 20px;
+        border-radius: 30px;
+        border: none;
+        margin-right: 10px;
+      }
+        button {
+          width: 120px;
+          height: 50px;
+          border-radius: 30px;
+          color: white;
+          text-transform: uppercase;
+          font-family: "Open Sans", sans-serif;
+          background-color: #1948ff;
+          border: 0;
+          font-size: 15px;
+          font-weight: 700;
+          margin-bottom: 2.5rem;
+        }
+      }
+      .phone {
+        margin-top: 50px;
+        display: flex;
+        /* align-items: center; */
+        /* justify-content: center; */
+        i.fa-phone {
+          color: #1948ff;
+
+          font-size: 30px;
+        }
+        h3 {
+          font-family: "Montserrat", sans-serif;
+          font-size: 25px;
+          font-weight: 700;
+          color: white;
+          margin-left: 5px;
+          margin-bottom: 20px;
+        }
+      }
+    }
+  }
+}
+.lastdiv {
+  width: 100%;
+  background-color:#111111;
+  padding: 20px 0;
+  p {
+     font-family: "Montserrat", sans-serif;
+    margin-top: 20px;
+    color: white;
+    text-align: center;
+    font-size:15px ;
+  }
+}
